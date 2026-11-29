@@ -10,5 +10,5 @@ class Solution:
             for i in range(n):
                 if s & (1<<i):
                     list_ += (nums[i],)
-            ans.add(tuple(list_))
+            ans.add(list_)
         return [list(x) for x in ans]
