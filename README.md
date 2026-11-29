@@ -316,6 +316,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0053-maximum-subarray](https://github.com/Abinayak03/Leet_code/tree/main/0053-maximum-subarray/) | Medium |
 | [0148-sort-list](https://github.com/Abinayak03/Leet_code/tree/main/0148-sort-list/) | Medium |
 | [0169-majority-element](https://github.com/Abinayak03/Leet_code/tree/master/0169-majority-element) |
+| [0191-number-of-1-bits](https://github.com/Abinayak03/Leet_code/tree/main/0191-number-of-1-bits/) | Easy |
 | [0240-search-a-2d-matrix-ii](https://github.com/Abinayak03/Leet_code/tree/main/0240-search-a-2d-matrix-ii/) | Medium |
 | [0912-sort-an-array](https://github.com/Abinayak03/Leet_code/tree/main/0912-sort-an-array/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/Abinayak03/Leet_code/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
@@ -370,6 +371,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0078-subsets](https://github.com/Abinayak03/Leet_code/tree/main/0078-subsets/) | Medium |
 | [0090-subsets-ii](https://github.com/Abinayak03/Leet_code/tree/main/0090-subsets-ii/) | Medium |
 | [0136-single-number](https://github.com/Abinayak03/Leet_code/tree/main/0136-single-number/) | Easy |
+| [0191-number-of-1-bits](https://github.com/Abinayak03/Leet_code/tree/main/0191-number-of-1-bits/) | Easy |
 | [0268-missing-number](https://github.com/Abinayak03/Leet_code/tree/master/0268-missing-number) |
 | [2220-minimum-bit-flips-to-convert-number](https://github.com/Abinayak03/Leet_code/tree/main/2220-minimum-bit-flips-to-convert-number/) | Easy |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/Abinayak03/Leet_code/tree/main/3513-number-of-unique-xor-triplets-i/) | Medium |
