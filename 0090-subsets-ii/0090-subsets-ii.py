@@ -6,9 +6,9 @@ class Solution:
         ans = set()
 
         for s in range(subsets):
-            list_ = []
+            list_ = ()
             for i in range(n):
                 if s & (1<<i):
-                    list_.append(nums[i])
+                    list_ += (nums[i],)
             ans.add(tuple(list_))
         return [list(x) for x in ans]
