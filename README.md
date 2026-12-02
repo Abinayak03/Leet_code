@@ -186,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Abinayak03/Leet_code/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/Abinayak03/Leet_code/tree/main/0050-powx-n/) | Medium |
+| [0062-unique-paths](https://github.com/Abinayak03/Leet_code/tree/main/0062-unique-paths/) | Medium |
 | [0066-plus-one](https://github.com/Abinayak03/Leet_code/tree/master/0066-plus-one) |
 | [0069-sqrtx](https://github.com/Abinayak03/Leet_code/tree/main/0069-sqrtx/) | Easy |
 | [0070-climbing-stairs](https://github.com/Abinayak03/Leet_code/tree/main/0070-climbing-stairs/) | Easy |
@@ -433,6 +434,7 @@ A collection of LeetCode questions to ace the coding interview!
 | ------- | ------- |
 | [0032-longest-valid-parentheses](https://github.com/Abinayak03/Leet_code/tree/main/0032-longest-valid-parentheses/) | Hard |
 | [0053-maximum-subarray](https://github.com/Abinayak03/Leet_code/tree/main/0053-maximum-subarray/) | Medium |
+| [0062-unique-paths](https://github.com/Abinayak03/Leet_code/tree/main/0062-unique-paths/) | Medium |
 | [0070-climbing-stairs](https://github.com/Abinayak03/Leet_code/tree/main/0070-climbing-stairs/) | Easy |
 | [0085-maximal-rectangle](https://github.com/Abinayak03/Leet_code/tree/main/0085-maximal-rectangle/) | Hard |
 | [0115-distinct-subsequences](https://github.com/Abinayak03/Leet_code/tree/main/0115-distinct-subsequences/) | Hard |
@@ -596,6 +598,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Combinatorics
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0062-unique-paths](https://github.com/Abinayak03/Leet_code/tree/main/0062-unique-paths/) | Medium |
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Abinayak03/Leet_code/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 ## Minimax
 | Problem Name | Difficulty |
