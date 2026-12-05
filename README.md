@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [3518-smallest-palindromic-rearrangement-ii](https://github.com/Abinayak03/Leet_code/tree/main/3518-smallest-palindromic-rearrangement-ii/) | Hard |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Abinayak03/Leet_code/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/Abinayak03/Leet_code/tree/main/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Abinayak03/Leet_code/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Trie
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Abinayak03/Leet_code/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/Abinayak03/Leet_code/tree/main/3534-path-existence-queries-in-a-graph-ii/) | Hard |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Abinayak03/Leet_code/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
+| [3884-first-matching-character-from-both-ends](https://github.com/Abinayak03/Leet_code/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
