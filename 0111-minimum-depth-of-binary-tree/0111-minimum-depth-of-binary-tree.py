@@ -12,10 +12,8 @@ class Solution:
             left_ = dfs(root.left)
             right_ = dfs(root.right)
 
-            if left_==0: 
-                return right_+1
-            if right_==0:
-                return left_+1
+            if not left_ or not right_:
+                return left_ + right_ + 1
 
             else: return min(left_, right_) + 1
         return dfs(root)
