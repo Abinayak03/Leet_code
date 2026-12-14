@@ -473,6 +473,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0199-binary-tree-right-side-view](https://github.com/Abinayak03/Leet_code/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0993-cousins-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [2685-count-the-number-of-complete-components](https://github.com/Abinayak03/Leet_code/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Abinayak03/Leet_code/tree/main/2812-find-the-safest-path-in-a-grid/) | Medium |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Abinayak03/Leet_code/tree/main/3286-find-a-safe-walk-through-a-grid/) | Medium |
@@ -529,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0543-diameter-of-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0993-cousins-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0993-cousins-in-binary-tree/) | Easy |
 | [2685-count-the-number-of-complete-components](https://github.com/Abinayak03/Leet_code/tree/main/2685-count-the-number-of-complete-components/) | Medium |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -734,6 +736,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0543-diameter-of-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0993-cousins-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## Binary Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -753,6 +756,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0543-diameter-of-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0543-diameter-of-binary-tree/) | Easy |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0637-average-of-levels-in-binary-tree/) | Easy |
 | [0863-all-nodes-distance-k-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0863-all-nodes-distance-k-in-binary-tree/) | Medium |
+| [0993-cousins-in-binary-tree](https://github.com/Abinayak03/Leet_code/tree/main/0993-cousins-in-binary-tree/) | Easy |
 ## DP on Trees
 | Problem Name | Difficulty |
 | ------- | ------- |
