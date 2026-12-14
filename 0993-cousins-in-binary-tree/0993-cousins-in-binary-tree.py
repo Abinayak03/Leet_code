@@ -32,4 +32,3 @@ class Solution:
                 return True
             if flag_x or flag_y:
                 return False
-        return False
