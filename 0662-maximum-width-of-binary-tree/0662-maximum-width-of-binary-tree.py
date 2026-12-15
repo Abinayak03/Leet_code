@@ -6,6 +6,8 @@
 #         self.right = right
 class Solution:
     def widthOfBinaryTree(self, root: TreeNode | None) -> int:
+        if not root:
+            return 0
         queue = deque([[root, 0]])
         ans = 0
         while queue:
