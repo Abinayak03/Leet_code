@@ -6,7 +6,7 @@
 #         self.right = right
 class Solution:
     def buildTree(self, preorder: list[int], inorder: list[int]) -> TreeNode | None:
-        if not preorder or not inorder:
+        if not preorder:
             return None
         root = TreeNode(preorder[0])
         mid = inorder.index(root.val)
